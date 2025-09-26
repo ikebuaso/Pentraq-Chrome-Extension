@@ -1,0 +1,116 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 390px;
+  height: 500px;
+  background: #472424; 
+  color: #ffffff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  border-bottom: 1px solid #fff;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  ;
+}
+
+header p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: monospace;
+  margin-left: 30px
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.status {
+  margin: 0 15px 5px 15px;
+  padding: 5px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff; 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#score-msg {
+  margin: 0 15px 25px 15px;
+  padding: 8px;
+  font-size: 16px;
+  text-align: center;
+  color: white; 
+  font-family: monospace;
+}
+
+#checks {
+  margin: 10px 0 20px 0;
+  list-style: none;
+  padding: 0 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#checks li {
+  margin: 0;
+  padding: 12px 15px 12px 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+
+#checks li::before {
+  content: url(images/shield.png);
+  position: absolute;
+  left: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  align-items: center;
+}
+
+
+footer {
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#fullReport {
+  padding: 12px 24px;
+  background: #dc2626;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-family: monospace;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  width: 80%;
+  max-width: 300px;
+}
+
+#fullReport:hover {
+  background: #b91c1c;
+}
